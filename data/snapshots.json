@@ -31213,6 +31213,122 @@
           "commits_4w": 1788
         }
       }
+    },
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20T06:00:37.557828",
+      "frameworks": {
+        "LangChain": {
+          "repo": "langchain-ai/langchain",
+          "stars": 150972,
+          "forks": 25343,
+          "issues": 854,
+          "watchers": 938,
+          "size": 650768,
+          "pushed": "2026-12-20T05:00:25Z",
+          "commits_52w": 2992,
+          "commits_4w": 224
+        },
+        "AutoGen": {
+          "repo": "microsoft/autogen",
+          "stars": 62009,
+          "forks": 9470,
+          "issues": 1168,
+          "watchers": 538,
+          "size": 148819,
+          "pushed": "2026-11-12T10:19:36Z",
+          "commits_52w": 6,
+          "commits_4w": 0
+        },
+        "Mem0": {
+          "repo": "mem0ai/mem0",
+          "stars": 70741,
+          "forks": 8480,
+          "issues": 1232,
+          "watchers": 256,
+          "size": 70023,
+          "pushed": "2026-12-16T11:30:24Z",
+          "commits_52w": 798,
+          "commits_4w": 8
+        },
+        "LlamaIndex": {
+          "repo": "run-llama/llama_index",
+          "stars": 53308,
+          "forks": 8857,
+          "issues": 1799,
+          "watchers": 302,
+          "size": 584882,
+          "pushed": "2026-12-17T19:18:34Z",
+          "commits_52w": 692,
+          "commits_4w": 73
+        },
+        "CrewAI": {
+          "repo": "crewAIInc/crewAI",
+          "stars": 62067,
+          "forks": 9583,
+          "issues": 1480,
+          "watchers": 395,
+          "size": 319089,
+          "pushed": "2026-12-20T05:40:15Z",
+          "commits_52w": 1555,
+          "commits_4w": 147
+        },
+        "LiteLLM": {
+          "repo": "BerriAI/litellm",
+          "stars": 65355,
+          "forks": 14233,
+          "issues": 6401,
+          "watchers": 243,
+          "size": 3792682,
+          "pushed": "2026-12-20T05:50:08Z",
+          "commits_52w": 39868,
+          "commits_4w": 3137
+        },
+        "DSPy": {
+          "repo": "stanfordnlp/dspy",
+          "stars": 39586,
+          "forks": 3633,
+          "issues": 941,
+          "watchers": 217,
+          "size": 190195,
+          "pushed": "2026-12-19T14:13:02Z",
+          "commits_52w": 587,
+          "commits_4w": 43
+        },
+        "SemanticKernel": {
+          "repo": "microsoft/semantic-kernel",
+          "stars": 28898,
+          "forks": 4933,
+          "issues": 479,
+          "watchers": 296,
+          "size": 108404,
+          "pushed": "2026-12-18T19:39:13Z",
+          "commits_52w": 405,
+          "commits_4w": 52
+        },
+        "Haystack": {
+          "repo": "deepset-ai/haystack",
+          "stars": 27282,
+          "forks": 3624,
+          "issues": 174,
+          "watchers": 164,
+          "size": 578457,
+          "pushed": "2026-12-19T02:08:49Z",
+          "commits_52w": 2525,
+          "commits_4w": 272
+        },
+        "PydanticAI": {
+          "repo": "pydantic/pydantic-ai",
+          "stars": 21806,
+          "forks": 3512,
+          "issues": 2901,
+          "watchers": 117,
+          "size": 580641,
+          "pushed": "2026-12-20T05:58:16Z",
+          "commits_52w": 6128,
+          "commits_4w": 1458
+        }
+      }
     }
   ]
 }
