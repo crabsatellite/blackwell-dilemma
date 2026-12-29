@@ -1,3 +1,5 @@
+> **Archived:** Preserved as the public archive of the pre-registered prediction experiment and earlier Lean 4 (`v4.30.0-rc2`) proofs. The current paper edition's `v4.34.1` Lean 4 formalization lives at https://github.com/CrabResearch/blackwell-dilemma-lean4.
+
 # When More Payoff Information Hurts
 
 [Objective Alignment under Endogenous Feasibility](https://doi.org/10.5281/zenodo.19251486) studies what a more accurate report does for a manager and a planner whose objectives can differ.
